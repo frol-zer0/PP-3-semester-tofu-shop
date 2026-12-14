@@ -1,0 +1,1 @@
+global.tick += 1;

@@ -1,0 +1,1 @@
+if (quest_active("talk_dad")) scenario_dad_talk();

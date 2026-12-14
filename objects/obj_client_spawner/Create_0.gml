@@ -1,0 +1,10 @@
+delay   = 120;      // п.14: «спустя несколько секунд»
+spawned = 0;
+state   = "wait";
+clients_spawned = 0
+spawn_timer = 5
+cooldown      = 0;
+max_clients   = 3;
+spawn_x       = x;
+spawn_y       = y;
+cooldown_time = 180;
